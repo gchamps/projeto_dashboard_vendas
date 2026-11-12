@@ -1,4 +1,4 @@
-# 📊 Dashboard de Vendas | Python + Streamlit + Power BI
+# 📊 Dashboard de Vendas | Python + Streamlit
 
 ## 📌 Visão Geral
 
@@ -8,7 +8,6 @@ Este projeto simula um cenário real de análise de dados de vendas, cobrindo to
 - Tratamento e transformação de dados
 - Análise exploratória com Python
 - Construção de dashboard interativo com Streamlit
-- Preparação para visualização executiva no Power BI
 
 O objetivo é demonstrar habilidades práticas em análise de dados com foco em geração de valor para o negócio.
 
@@ -43,8 +42,8 @@ projeto_dashboard_vendas/
 │   ├── etl.py
 │   ├── analysis.py
 │
-├── dashboards/           # Power BI
-│   └── powerbi.pbix
+├── notebooks/            # Análise exploratória
+│   └── analise_exploratoria.ipynb
 │
 ├── reports/              # Insights de negócio
 │   └── insights.md
@@ -61,7 +60,6 @@ projeto_dashboard_vendas/
 
 - **Python** (Pandas, NumPy, Faker)
 - **Streamlit** (Dashboard interativo)
-- **Power BI** (Visualização executiva)
 - **Git & GitHub** (Versionamento)
 
 ---
@@ -145,10 +143,10 @@ streamlit run ../app/app.py
 
 ```bash
 # 1. Clonar repositório
-git clone https://github.com/seu-usuario/dashboard-vendas-python.git
+git clone https://github.com/gchamps/projeto_dashboard_vendas.git
 
 # 2. Entrar na pasta
-cd dashboard-vendas-python
+cd projeto_dashboard_vendas
 
 # 3. Criar ambiente virtual
 python -m venv venv
@@ -174,11 +172,17 @@ streamlit run ../app/app.py
 
 ## 📊 Principais Insights
 
-* Produtos eletrônicos concentram a maior parte da receita
-* Região Sudeste lidera em lucratividade
-* Existe sazonalidade no fim do ano (pico de vendas)
-* Ticket médio elevado indica foco em produtos de maior valor
-* Oportunidade de crescimento em regiões menos exploradas
+> Dados fictícios: os resultados descrevem apenas este dataset. Detalhes em [`reports/insights.md`](reports/insights.md).
+
+* Eletrônicos concentram ~81% da receita (Notebook e Smartphone lideram)
+* Centro-Oeste lidera em receita e lucro; margem ≈ 35% e pouco variável entre regiões
+* Pico de receita em dez/2025, mas sem tendência clara de crescimento
+* Ticket médio (receita por unidade) ≈ R$ 1.858
+
+## 🔭 Próximos passos
+
+* Dashboard no Power BI
+* Deploy do Streamlit (Community Cloud)
 
 ---
 
